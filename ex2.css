@@ -1,0 +1,42 @@
+body{
+     background-color: grey;
+     font-size: 32px;
+     font-weight: bold;
+}
+
+
+.tl{
+    color: blue;
+    position: fixed;
+    top: 10px;
+    left: 10px;
+}
+
+.tr{
+    color: rgb(255, 0, 0);
+    position: fixed;
+    top: 10px;
+    right: 10px;
+}
+
+.bl{
+    color: rgb(4, 66, 4);
+    position: fixed;
+    bottom: 10px;
+    left: 10px;
+}
+
+.br{
+    color: rgb(69, 8, 109);
+    position: fixed;
+    bottom: 10px;
+    right: 10px;
+}
+
+.c{
+    color: rgb(10, 10, 10);
+    position: fixed;
+    top: 50%;
+    left: 45%;  
+    font-size: 50px;
+} 
